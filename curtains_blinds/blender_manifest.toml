@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "curtains_blinds"
+version = "1.0.0"
+name = "Curtains and Blinds"
+tagline = "Click two corners of a window and the curtain hangs"
+maintainer = "Silhouette People"
+type = "add-on"
+website = "https://github.com/magfg2020-sudo/curtains-blinds"
+tags = ["Add Mesh", "Modeling", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]

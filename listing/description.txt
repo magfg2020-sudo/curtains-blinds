@@ -1,0 +1,39 @@
+Click two corners of a window and the curtain hangs, with real folds, down to the floor.
+
+**Seven kinds.** Curtains on rings or a rail, eyelet curtains, sheers, roller blinds, Roman blinds, Venetian blinds and vertical blinds.
+
+**Open and close.** One slider draws the curtains aside, lifts the blinds or slides the strips. The slats turn too.
+
+**Many windows at once.** Select your window objects and press one button. The curtains hang on the side you look from and move with the windows.
+
+### What's included
+
+- Tied-back curtains, and sheers as a second layer behind them
+- Folds: size, fullness, neat or untidy, new folds with one click
+- Plain, stripes, bands and checks in your own two colours
+- Light shines through the cloth
+- UV map in metres, for your own fabrics
+- Three levels of detail
+- *Make Plain Mesh* when you want to model on by hand
+
+### How to use it
+
+1. Open the sidebar in the 3D Viewport (N) and choose the *Curtains* tab.
+2. Press *Hang by Two Clicks* and click two opposite corners of a window.
+3. Choose the style and the settings.
+
+### Good to know
+
+- The settings cannot be animated with keyframes, and the cloth is not simulated.
+- A curtain of 2.4 x 2.4 m has about 8,000 faces at the normal detail.
+- The cloth is one layer without thickness.
+- *See-through* looks grainy in Eevee with few samples.
+- Sizes assume that your scene is in real units: 1 Blender unit is 1 m at the default unit scale.
+
+The windows, the door and the person in the pictures are from our free add-ons Doors and Windows, and Scale People. They are not included, and neither is the furniture.
+
+Free for personal and commercial work.
+
+Guide, source and help: https://github.com/magfg2020-sudo/curtains-blinds
+
+The code was written with the help of AI and tested in Blender 4.2 LTS and 5.2 LTS. No internet connection is used.
